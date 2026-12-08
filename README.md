@@ -1,8 +1,14 @@
 ﻿# 离线法律助手 APK
 
-Capacitor Android wrapper for the offline legal PWA.
+直接下载 APK：
 
-- Web app assets are bundled in `android/app/src/main/assets/public`.
-- Model is not bundled; download LegalOne-1.7B Q4_K_M and import in the app.
-- Build via GitHub Actions: `.github/workflows/build-apk.yml`.
-- The debug APK is available in Actions artifacts.
+https://github.com/yinque91/legal-mobile-android/releases/download/apk-v1.0.0/LegalMobile.apk
+
+- Android 8.0+ (minSdk 26)
+- Web assets are bundled inside the APK
+- 模型不打包：先下载 `LegalOne-1.7B.Q4_K_M.gguf`（1.28 GB），在 App 设置里导入
+- 模型下载：https://github.com/yinque91/legal-mobile/releases/download/legalone-1.7b/LegalOne-1.7B.Q4_K_M.gguf
+- 安装时如遇 Play Protect 提示，选择“仍要安装”（debug APK）
+- 仅法律信息参考，不构成正式法律意见
+
+Build: GitHub Actions workflow `.github/workflows/build-apk.yml`.
