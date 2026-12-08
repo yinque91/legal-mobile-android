@@ -1,0 +1,19 @@
+﻿{
+    "name":  "法条 · 离线法律助手",
+    "short_name":  "离线法律",
+    "id":  "./",
+    "description":  "手机本地运行的法律信息助手：法律模型、资料检索、完全离线。",
+    "start_url":  "./",
+    "scope":  "./",
+    "display":  "standalone",
+    "background_color":  "#f5f1e8",
+    "theme_color":  "#1f4d3a",
+    "icons":  [
+                  {
+                      "src":  "./icons/app-icon.svg",
+                      "sizes":  "any",
+                      "type":  "image/svg+xml",
+                      "purpose":  "any maskable"
+                  }
+              ]
+}
